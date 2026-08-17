@@ -1,9 +1,12 @@
 # Skaner dostępności z warstwą weryfikacji
 
-System, który automatycznie zbadał **2 254 witryny** w Chicago i Toronto —
-oraz **pięć niezależnych testów**, które sprawdziły, czy jego wynikom można
-ufać. Testy wykryły trzy klasy błędnych danych, w tym takie, które skaner
-raportował jako **poprawne pomiary**.
+System, który przetworzył **1 950 domen** w Chicago i Toronto i zmierzył
+z nich **1 554 witryny** — oraz **pięć niezależnych testów**, które sprawdziły,
+czy jego wynikom można ufać. Testy wykryły trzy klasy błędnych danych, w tym
+takie, które skaner raportował jako **poprawne pomiary**.
+
+Arytmetyka zbioru domyka się jawnie: 1 950 − 351 odrzuconych − 45 nieudanych
+przebiegów = 1 554 zmierzone.
 
 Wyniki opublikowane na [provenaccess.com](https://provenaccess.com).
 Wynik potwierdził niezależnie zastępca dyrektora WebAIM, autor badania
