@@ -1,0 +1,26 @@
+# DANE NIE TRAFIAJA DO REPOZYTORIUM.
+# Zbior wynikowy zawiera 915 adresow e-mail i 1320 numerow telefonu
+# prawdziwych firm, pochodzacych z OpenStreetMap (licencja ODbL).
+# Publikujemy kod, nie dane.
+
+*.csv
+*.tsv
+*.txt
+*.bak
+*.json
+*.db
+
+# raporty i notatki robocze
+*.md
+!README.md
+
+# biblioteki zewnetrzne
+axe.min.js
+
+# strona
+strona/
+strona-*/
+
+# Windows
+Thumbs.db
+desktop.ini
